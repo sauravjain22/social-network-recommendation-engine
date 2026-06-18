@@ -7,3 +7,6 @@ QandA.txt
 # Python Cache
 __pycache__/
 *.pyc
+
+#code Explaination file
+Code_Explaination.txt
